@@ -4,6 +4,16 @@
   <br /><br />
 
   <p>
+    <a href="https://github.com/MarkMartinns/AdbMonitor/releases/download/v1.1/AdbMonitor-v1.1.apk">
+      <img src="https://img.shields.io/badge/Baixar%20APK-AdbMonitor--v1.1.apk%20(~21%20KB)-2EA043?style=for-the-badge&logo=android&logoColor=white" alt="Baixar AdbMonitor-v1.1.apk" height="36" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/MarkMartinns/AdbMonitor/releases/tag/v1.1">
+      <img src="https://img.shields.io/badge/GitHub%20Release-v1.1%20(Est%C3%A1vel)-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Release v1.1" height="36" />
+    </a>
+  </p>
+
+  <p>
     <img src="https://img.shields.io/badge/Vers%C3%A3o-1.1-2EA043?style=for-the-badge&logo=android&logoColor=white" alt="Versão 1.1" />
     <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026%E2%80%9334)-3FB950?style=for-the-badge&logo=android&logoColor=0D1117" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/Porta%20TCP-5555%20Local%20%2B%20VPN-1F6FEB?style=for-the-badge&logo=wireguard&logoColor=white" alt="Porta 5555 Local e VPN" />
@@ -20,6 +30,7 @@
   <br /><br />
 
   <p>
+    <a href="#download"><img src="https://img.shields.io/badge/Download%20APK-2EA043?style=flat-square&logo=android&logoColor=white" alt="Download APK" /></a>
     <a href="#visao-geral"><img src="https://img.shields.io/badge/Vis%C3%A3o%20Geral-161B22?style=flat-square&logo=android&logoColor=3FB950" alt="Visão Geral" /></a>
     <a href="#destaques"><img src="https://img.shields.io/badge/Destaques-161B22?style=flat-square&logo=sparkles&logoColor=F0B429" alt="Destaques" /></a>
     <a href="#interface"><img src="https://img.shields.io/badge/Interface%20(3%20Estados)-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Interface" /></a>
@@ -30,6 +41,39 @@
     <a href="#changelog"><img src="https://img.shields.io/badge/Changelog-161B22?style=flat-square&logo=git&logoColor=3FB950" alt="Changelog" /></a>
   </p>
 </div>
+
+<p align="center"><img src="docs/images/divider-neon.svg" width="100%" alt="" /></p>
+
+<a id="download"></a>
+## 📥 Download do APK (v1.1)
+
+Baixe o APK pronto para instalação direta no seu Android (sem precisar compilar):
+
+<div align="center">
+  <br />
+  <a href="https://github.com/MarkMartinns/AdbMonitor/releases/download/v1.1/AdbMonitor-v1.1.apk">
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20Direto-AdbMonitor--v1.1.apk%20(21%20KB)-2EA043?style=for-the-badge&logo=android&logoColor=white" alt="Download Direto AdbMonitor-v1.1.apk" height="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/MarkMartinns/AdbMonitor/releases/tag/v1.1">
+    <img src="https://img.shields.io/badge/Ver%20Notas%20da%20Vers%C3%A3o-Release%20v1.1-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Ver Release v1.1" height="40" />
+  </a>
+  <br /><br />
+</div>
+
+| Informação | Detalhe |
+| :--- | :--- |
+| **Arquivo APK** | [`AdbMonitor-v1.1.apk`](https://github.com/MarkMartinns/AdbMonitor/releases/download/v1.1/AdbMonitor-v1.1.apk) |
+| **Versão / Build** | `v1.1` (`versionCode 2`) |
+| **Pacote** | `com.mark.adbmonitor` |
+| **Compatibilidade** | Android 8.0+ (`minSdk 26` / `targetSdk 34`) — **Universal (sem libs nativas)** |
+| **Tamanho** | `20.961 bytes` (~21 KB) |
+| **SHA-256** | `1C041694BD53190B7B6EAFCAF383DCC0F1C48A75E82F05245ED4B3AC3F2DC974` |
+
+```powershell
+# Instalação rápida via ADB após baixar o APK
+adb install -r AdbMonitor-v1.1.apk
+```
 
 <p align="center"><img src="docs/images/divider-neon.svg" width="100%" alt="" /></p>
 
