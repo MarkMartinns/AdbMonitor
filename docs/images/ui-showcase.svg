@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710" role="img" aria-label="Interface do ADB Monitor v1.1 nos 3 estados reais: Ativa, Aguardando Conexão e Inativa">
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D13"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111722"/>
+    </linearGradient>
+    <radialGradient id="greenAura" cx="19%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#2EA043" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2EA043" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberAura" cx="50%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#D29922" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D29922" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redAura" cx="81%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#F85149" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F85149" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="phoneShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Stage -->
+  <rect x="2" y="2" width="1196" height="706" rx="26" fill="url(#stageBg)" stroke="#30363D" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="706" rx="26" fill="url(#greenAura)"/>
+  <rect x="2" y="2" width="1196" height="706" rx="26" fill="url(#amberAura)"/>
+  <rect x="2" y="2" width="1196" height="706" rx="26" fill="url(#redAura)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1">
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="280" x2="1200" y2="280"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="560" x2="1200" y2="560"/>
+    <line x1="400" y1="0" x2="400" y2="710"/>
+    <line x1="800" y1="0" x2="800" y2="710"/>
+  </g>
+
+  <!-- Top Stage Labels -->
+  <g font-family="Segoe UI, -apple-system, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">
+    <rect x="94" y="22" width="260" height="28" rx="14" fill="#0F2C1A" stroke="#2EA043" stroke-width="1.4"/>
+    <circle cx="114" cy="36" r="4.5" fill="#3FB950"/>
+    <text x="232" y="40" text-anchor="middle" fill="#3FB950">ESTADO 1 • SESSÃO ATIVA</text>
+
+    <rect x="462" y="22" width="276" height="28" rx="14" fill="#2C210B" stroke="#D29922" stroke-width="1.4"/>
+    <circle cx="482" cy="36" r="4.5" fill="#F0B429"/>
+    <text x="608" y="40" text-anchor="middle" fill="#F0B429">ESTADO 2 • PRONTO / ESPERA</text>
+
+    <rect x="846" y="22" width="260" height="28" rx="14" fill="#301215" stroke="#F85149" stroke-width="1.4"/>
+    <circle cx="866" cy="36" r="4.5" fill="#FF7B72"/>
+    <text x="984" y="40" text-anchor="middle" fill="#FF7B72">ESTADO 3 • INATIVA / FECHADA</text>
+  </g>
+
+  <!-- ══════════════════ PHONE 1: ATIVA (Notebook conectado) ══════════════════ -->
+  <g transform="translate(52, 66)" filter="url(#phoneShadow)">
+    <rect x="0" y="0" width="344" height="618" rx="34" fill="#1C2128" stroke="#30363D" stroke-width="2.5"/>
+    <rect x="10" y="10" width="324" height="598" rx="26" fill="#0D1117"/>
+    <circle cx="172" cy="24" r="4.5" fill="#21262D"/>
+
+    <!-- Header -->
+    <g transform="translate(26, 44)">
+      <text x="0" y="16" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="21" font-weight="800">ADB Monitor</text>
+      <text x="0" y="34" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">Ultima verificacao: 11:42:09</text>
+    </g>
+
+    <!-- Card 1: CONEXAO ADB -->
+    <g transform="translate(24, 90)">
+      <rect x="0" y="0" width="296" height="86" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="21" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">CONEXAO ADB</text>
+      <circle cx="21" cy="43" r="6.5" fill="#2EA043" filter="url(#dotGlow)"/>
+      <text x="35" y="48" fill="#2EA043" font-family="Segoe UI, sans-serif" font-size="14.5" font-weight="800">ATIVA (Notebook conectado)</text>
+      <text x="14" y="69" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.8">Watchdog do notebook ativo via VPN (ha 2s).</text>
+    </g>
+
+    <!-- Card 2: PORTA 5555 -->
+    <g transform="translate(24, 186)">
+      <rect x="0" y="0" width="296" height="86" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="21" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">PORTA 5555 (TCP/IP)</text>
+      <circle cx="21" cy="43" r="6.5" fill="#2EA043" filter="url(#dotGlow)"/>
+      <text x="35" y="48" fill="#2EA043" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800">ABERTA</text>
+      <text x="14" y="69" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.2">Local 127.0.0.1:5555 = OK  |  VPN 10.10.10.10 = OK</text>
+    </g>
+
+    <!-- Card 3: DIAGNOSTICO DETALHADO -->
+    <g transform="translate(24, 282)">
+      <rect x="0" y="0" width="296" height="226" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="22" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">DIAGNOSTICO DETALHADO</text>
+
+      <g font-family="Segoe UI, sans-serif" font-size="10.8" fill="#8B949E">
+        <text x="14" y="46">Depuracao ADB</text>
+        <text x="14" y="69">Servico adbd</text>
+        <text x="14" y="92">service.adb.tcp.port</text>
+        <text x="14" y="115">TCP Local (127.0.0.1:5555)</text>
+        <text x="14" y="138">TCP VPN (:5555)</text>
+        <text x="14" y="161">VPN / IP ativo</text>
+        <text x="14" y="184">Rede atual</text>
+        <text x="14" y="207">Heartbeat Notebook</text>
+      </g>
+      <g font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">
+        <text x="282" y="46" fill="#2EA043">Ativada (1)</text>
+        <text x="282" y="69" fill="#2EA043">running</text>
+        <text x="282" y="92" fill="#2EA043">5555</text>
+        <text x="282" y="115" fill="#2EA043">Aberta</text>
+        <text x="282" y="138" fill="#2EA043">Aberta (10.10.10.10)</text>
+        <text x="282" y="161" fill="#2EA043">wg0 (10.10.10.10)</text>
+        <text x="282" y="184" fill="#F0F6FC">Wi-Fi + VPN</text>
+        <text x="282" y="207" fill="#2EA043">ha 2s</text>
+      </g>
+    </g>
+
+    <!-- Button & Footer -->
+    <rect x="24" y="522" width="296" height="40" rx="10" fill="#1F6FEB"/>
+    <text x="172" y="547" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Verificar agora</text>
+    <text x="172" y="582" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.5">Atualizacao automatica a cada 3s</text>
+  </g>
+
+  <!-- ══════════════════ PHONE 2: AGUARDANDO CONEXAO ══════════════════ -->
+  <g transform="translate(428, 66)" filter="url(#phoneShadow)">
+    <rect x="0" y="0" width="344" height="618" rx="34" fill="#1C2128" stroke="#30363D" stroke-width="2.5"/>
+    <rect x="10" y="10" width="324" height="598" rx="26" fill="#0D1117"/>
+    <circle cx="172" cy="24" r="4.5" fill="#21262D"/>
+
+    <!-- Header -->
+    <g transform="translate(26, 44)">
+      <text x="0" y="16" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="21" font-weight="800">ADB Monitor</text>
+      <text x="0" y="34" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">Ultima verificacao: 11:42:12</text>
+    </g>
+
+    <!-- Card 1: CONEXAO ADB -->
+    <g transform="translate(24, 90)">
+      <rect x="0" y="0" width="296" height="86" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="21" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">CONEXAO ADB</text>
+      <circle cx="21" cy="43" r="6.5" fill="#D29922" filter="url(#dotGlow)"/>
+      <text x="35" y="48" fill="#D29922" font-family="Segoe UI, sans-serif" font-size="15.5" font-weight="800">AGUARDANDO CONEXAO</text>
+      <text x="14" y="69" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.4">Porta 5555 pronta, sem heartbeat recente do PC.</text>
+    </g>
+
+    <!-- Card 2: PORTA 5555 -->
+    <g transform="translate(24, 186)">
+      <rect x="0" y="0" width="296" height="86" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="21" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">PORTA 5555 (TCP/IP)</text>
+      <circle cx="21" cy="43" r="6.5" fill="#2EA043" filter="url(#dotGlow)"/>
+      <text x="35" y="48" fill="#2EA043" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800">ABERTA</text>
+      <text x="14" y="69" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.2">Local 127.0.0.1:5555 = OK  |  VPN 10.20.0.2 = OK</text>
+    </g>
+
+    <!-- Card 3: DIAGNOSTICO DETALHADO -->
+    <g transform="translate(24, 282)">
+      <rect x="0" y="0" width="296" height="226" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="22" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">DIAGNOSTICO DETALHADO</text>
+
+      <g font-family="Segoe UI, sans-serif" font-size="10.8" fill="#8B949E">
+        <text x="14" y="46">Depuracao ADB</text>
+        <text x="14" y="69">Servico adbd</text>
+        <text x="14" y="92">service.adb.tcp.port</text>
+        <text x="14" y="115">TCP Local (127.0.0.1:5555)</text>
+        <text x="14" y="138">TCP VPN (:5555)</text>
+        <text x="14" y="161">VPN / IP ativo</text>
+        <text x="14" y="184">Rede atual</text>
+        <text x="14" y="207">Heartbeat Notebook</text>
+      </g>
+      <g font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">
+        <text x="282" y="46" fill="#2EA043">Ativada (1)</text>
+        <text x="282" y="69" fill="#2EA043">running</text>
+        <text x="282" y="92" fill="#2EA043">5555</text>
+        <text x="282" y="115" fill="#2EA043">Aberta</text>
+        <text x="282" y="138" fill="#2EA043">Aberta (10.20.0.2)</text>
+        <text x="282" y="161" fill="#2EA043">tun0 (10.20.0.2)</text>
+        <text x="282" y="184" fill="#F0F6FC">Dados Moveis + VPN</text>
+        <text x="282" y="207" fill="#8B949E">ha 48s</text>
+      </g>
+    </g>
+
+    <!-- Button & Footer -->
+    <rect x="24" y="522" width="296" height="40" rx="10" fill="#1F6FEB"/>
+    <text x="172" y="547" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Verificar agora</text>
+    <text x="172" y="582" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.5">Atualizacao automatica a cada 3s</text>
+  </g>
+
+  <!-- ══════════════════ PHONE 3: INATIVA ══════════════════ -->
+  <g transform="translate(804, 66)" filter="url(#phoneShadow)">
+    <rect x="0" y="0" width="344" height="618" rx="34" fill="#1C2128" stroke="#30363D" stroke-width="2.5"/>
+    <rect x="10" y="10" width="324" height="598" rx="26" fill="#0D1117"/>
+    <circle cx="172" cy="24" r="4.5" fill="#21262D"/>
+
+    <!-- Header -->
+    <g transform="translate(26, 44)">
+      <text x="0" y="16" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="21" font-weight="800">ADB Monitor</text>
+      <text x="0" y="34" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11">Ultima verificacao: 11:42:15</text>
+    </g>
+
+    <!-- Card 1: CONEXAO ADB -->
+    <g transform="translate(24, 90)">
+      <rect x="0" y="0" width="296" height="86" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="21" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">CONEXAO ADB</text>
+      <circle cx="21" cy="43" r="6.5" fill="#F85149" filter="url(#dotGlow)"/>
+      <text x="35" y="48" fill="#F85149" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800">INATIVA</text>
+      <text x="14" y="69" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.2">Porta 5555 fechada. Ative adb tcpip 5555.</text>
+    </g>
+
+    <!-- Card 2: PORTA 5555 -->
+    <g transform="translate(24, 186)">
+      <rect x="0" y="0" width="296" height="86" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="21" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">PORTA 5555 (TCP/IP)</text>
+      <circle cx="21" cy="43" r="6.5" fill="#F85149" filter="url(#dotGlow)"/>
+      <text x="35" y="48" fill="#F85149" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800">FECHADA</text>
+      <text x="14" y="69" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.1">Local 127.0.0.1 = Fechada  |  VPN = Fechada</text>
+    </g>
+
+    <!-- Card 3: DIAGNOSTICO DETALHADO -->
+    <g transform="translate(24, 282)">
+      <rect x="0" y="0" width="296" height="226" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <text x="14" y="22" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">DIAGNOSTICO DETALHADO</text>
+
+      <g font-family="Segoe UI, sans-serif" font-size="10.8" fill="#8B949E">
+        <text x="14" y="46">Depuracao ADB</text>
+        <text x="14" y="69">Servico adbd</text>
+        <text x="14" y="92">service.adb.tcp.port</text>
+        <text x="14" y="115">TCP Local (127.0.0.1:5555)</text>
+        <text x="14" y="138">TCP VPN (:5555)</text>
+        <text x="14" y="161">VPN / IP ativo</text>
+        <text x="14" y="184">Rede atual</text>
+        <text x="14" y="207">Heartbeat Notebook</text>
+      </g>
+      <g font-family="Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="end">
+        <text x="282" y="46" fill="#2EA043">Ativada (1)</text>
+        <text x="282" y="69" fill="#2EA043">running</text>
+        <text x="282" y="92" fill="#D29922">(nao definida)</text>
+        <text x="282" y="115" fill="#F85149">Fechada</text>
+        <text x="282" y="138" fill="#F85149">Fechada (10.10.10.10)</text>
+        <text x="282" y="161" fill="#D29922">VPN desconectada</text>
+        <text x="282" y="184" fill="#F0F6FC">Wi-Fi</text>
+        <text x="282" y="207" fill="#8B949E">Nao recebido</text>
+      </g>
+    </g>
+
+    <!-- Button & Footer -->
+    <rect x="24" y="522" width="296" height="40" rx="10" fill="#1F6FEB"/>
+    <text x="172" y="547" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Verificar agora</text>
+    <text x="172" y="582" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10.5">Atualizacao automatica a cada 3s</text>
+  </g>
+</svg>

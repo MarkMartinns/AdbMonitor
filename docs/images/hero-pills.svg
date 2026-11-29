@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 184" width="1280" height="184" fill="none" role="img" aria-label="Destaques do ADB Monitor: Tempo Real 3s, Porta 5555 TCP/IP, VPN e Rede Ativa, Heartbeat Watchdog 15s">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2EA043"/>
+      <stop offset="100%" stop-color="#3FB950"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F6FEB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D29922"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="bgCard1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C2618"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="bgCard2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1F36"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="bgCard3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221134"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="bgCard4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B1E0A"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif">
+    <!-- Card 1: Tempo Real 3s -->
+    <rect x="8" y="12" width="298" height="160" rx="22" fill="url(#bgCard1)" stroke="url(#g1)" stroke-opacity="0.8" stroke-width="1.8"/>
+    <rect x="30" y="32" width="48" height="48" rx="14" fill="url(#g1)"/>
+    <polyline points="39,58 46,58 50,46 56,66 61,54 69,54" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="92" y="52" fill="#3FB950" font-size="12" font-weight="800" letter-spacing="1.1">POLLING 3 SEGUNDOS</text>
+    <text x="92" y="74" fill="#F0F6FC" font-size="19" font-weight="800">8 Métricas Vivas</text>
+    <text x="30" y="114" fill="#D0D7DE" font-size="13.8" font-weight="500">Checagem automática em background</text>
+    <text x="30" y="136" fill="#D0D7DE" font-size="13.8" font-weight="500">com botão manual instantâneo e Logcat.</text>
+
+    <!-- Card 2: Porta 5555 TCP/IP -->
+    <rect x="330" y="12" width="298" height="160" rx="22" fill="url(#bgCard2)" stroke="url(#g2)" stroke-opacity="0.8" stroke-width="1.8"/>
+    <rect x="352" y="32" width="48" height="48" rx="14" fill="url(#g2)"/>
+    <path d="M364,49 L373,56 L364,63" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="376" y1="63" x2="389" y2="63" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <text x="414" y="52" fill="#58A6FF" font-size="12" font-weight="800" letter-spacing="1.1">SONDAGEM DUPLA</text>
+    <text x="414" y="74" fill="#F0F6FC" font-size="19" font-weight="800">Porta 5555 TCP/IP</text>
+    <text x="352" y="114" fill="#D0D7DE" font-size="13.8" font-weight="500">Testa socket em 127.0.0.1:5555 e no</text>
+    <text x="352" y="136" fill="#D0D7DE" font-size="13.8" font-weight="500">IP ativo da VPN com timeout de 800 ms.</text>
+
+    <!-- Card 3: VPN & Rede Ativa -->
+    <rect x="652" y="12" width="298" height="160" rx="22" fill="url(#bgCard3)" stroke="url(#g3)" stroke-opacity="0.8" stroke-width="1.8"/>
+    <rect x="674" y="32" width="48" height="48" rx="14" fill="url(#g3)"/>
+    <path d="M698,42 L710,47 V56 C710,63.5 704.8,69.5 698,72 C691.2,69.5 686,63.5 686,56 V47 Z" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" fill="none"/>
+    <polyline points="693,57 697,61 704,53" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="736" y="52" fill="#E879F9" font-size="12" font-weight="800" letter-spacing="1.1">DETECÇÃO AUTOMÁTICA</text>
+    <text x="736" y="74" fill="#F0F6FC" font-size="19" font-weight="800">VPN &amp; Rede Ativa</text>
+    <text x="674" y="114" fill="#D0D7DE" font-size="13.8" font-weight="500">Detecta wg*, tun*, ipsec*, faixas</text>
+    <text x="674" y="136" fill="#D0D7DE" font-size="13.8" font-weight="500">10.10.10.x / 10.20.0.x e Wi-Fi ou 4G/5G.</text>
+
+    <!-- Card 4: Heartbeat Watchdog -->
+    <rect x="974" y="12" width="298" height="160" rx="22" fill="url(#bgCard4)" stroke="url(#g4)" stroke-opacity="0.8" stroke-width="1.8"/>
+    <rect x="996" y="32" width="48" height="48" rx="14" fill="url(#g4)"/>
+    <circle cx="1020" cy="56" r="12" stroke="#FFFFFF" stroke-width="2.6" fill="none"/>
+    <polyline points="1020,49 1020,56 1025,59" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="1058" y="52" fill="#FBBF24" font-size="12" font-weight="800" letter-spacing="1.1">WATCHDOG REMOTO</text>
+    <text x="1058" y="74" fill="#F0F6FC" font-size="19" font-weight="800">Heartbeat 15s</text>
+    <text x="996" y="114" fill="#D0D7DE" font-size="13.8" font-weight="500">Lê o epoch em adb_heartbeat.txt para</text>
+    <text x="996" y="136" fill="#D0D7DE" font-size="13.8" font-weight="500">confirmar se o notebook está ativo.</text>
+  </g>
+</svg>

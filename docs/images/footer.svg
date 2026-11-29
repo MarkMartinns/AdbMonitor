@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="ADB Monitor — Desenvolvido por MarkMartinns">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1117"/>
+      <stop offset="50%" stop-color="#111924"/>
+      <stop offset="100%" stop-color="#0B1218"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2EA043"/>
+      <stop offset="30%" stop-color="#3FB950"/>
+      <stop offset="58%" stop-color="#58A6FF"/>
+      <stop offset="82%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#D29922"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="112" rx="20" fill="url(#fBg)" stroke="#30363D" stroke-width="1.5"/>
+  <!-- Telemetry Pulse Line -->
+  <path d="M 36 26 H 380 L 402 26 L 416 10 L 432 38 L 448 18 L 462 26 H 740 L 758 26 L 772 12 L 788 36 L 804 20 L 818 26 H 1164" fill="none" stroke="url(#fLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <text x="600" y="68" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="800"><tspan fill="#3FB950">&gt;_</tspan>  ADB Monitor  •  Telemetria ADB TCP/IP, Porta 5555 e Watchdog VPN em tempo real</text>
+  <text x="600" y="92" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="12">Desenvolvido e mantido por MarkMartinns  •  v1.1  •  Java Puro  •  Android 8.0+ (API 26–34)</text>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420" role="img" aria-label="Arquitetura e Pipeline de Diagnóstico — ADB Monitor v1.1">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F15"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131924"/>
+    </linearGradient>
+    <linearGradient id="engineCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D223A"/>
+      <stop offset="100%" stop-color="#101826"/>
+    </linearGradient>
+    <linearGradient id="stateCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E261A"/>
+      <stop offset="100%" stop-color="#101720"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58A6FF"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3FB950"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A855F7"/>
+    </marker>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="2" y="2" width="1116" height="416" rx="24" fill="url(#archBg)" stroke="#30363D" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="32" y="38" fill="#F0F6FC" font-family="Segoe UI, sans-serif" font-size="18" font-weight="800">Arquitetura &amp; Pipeline de Telemetria — ADB Monitor v1.1</text>
+  <rect x="854" y="18" width="234" height="28" rx="14" fill="#0F2C1A" stroke="#2EA043" stroke-width="1.3"/>
+  <text x="971" y="36" text-anchor="middle" fill="#3FB950" font-family="Consolas, monospace" font-size="11.5" font-weight="700">ZERO ROOT • ZERO DEPS • ~21 KB</text>
+
+  <!-- Column 1: System & Network Probes -->
+  <rect x="28" y="64" width="280" height="252" rx="16" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  <text x="168" y="88" text-anchor="middle" fill="#58A6FF" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.6">SONDAS DO SISTEMA &amp; REDE</text>
+
+  <g font-family="Consolas, monospace" font-size="11" font-weight="600">
+    <rect x="44" y="102" width="248" height="28" rx="8" fill="#0D1117" stroke="#2EA043" stroke-opacity="0.6"/>
+    <text x="168" y="120" text-anchor="middle" fill="#E6EDF3">Settings.Global.ADB_ENABLED</text>
+
+    <rect x="44" y="136" width="248" height="28" rx="8" fill="#0D1117" stroke="#3FB950" stroke-opacity="0.6"/>
+    <text x="168" y="154" text-anchor="middle" fill="#E6EDF3">getprop init.svc.adbd / tcp.port</text>
+
+    <rect x="44" y="170" width="248" height="28" rx="8" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.7"/>
+    <text x="168" y="188" text-anchor="middle" fill="#E6EDF3">TCP Socket 127.0.0.1:5555 (800ms)</text>
+
+    <rect x="44" y="204" width="248" height="28" rx="8" fill="#0D1117" stroke="#A855F7" stroke-opacity="0.7"/>
+    <text x="168" y="222" text-anchor="middle" fill="#E6EDF3">NetworkInterface wg/tun/ipsec + :5555</text>
+
+    <rect x="44" y="238" width="248" height="28" rx="8" fill="#0D1117" stroke="#06B6D4" stroke-opacity="0.7"/>
+    <text x="168" y="256" text-anchor="middle" fill="#E6EDF3">ConnectivityManager (Wi-Fi/5G/VPN)</text>
+
+    <rect x="44" y="272" width="248" height="28" rx="8" fill="#0D1117" stroke="#D29922" stroke-opacity="0.75"/>
+    <text x="168" y="290" text-anchor="middle" fill="#F0B429">adb_heartbeat.txt (Epoch ≤ 15s)</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="308" y1="190" x2="352" y2="190" stroke="#58A6FF" stroke-width="2.6" marker-end="url(#arrowBlue)"/>
+
+  <!-- Column 2: Background Engine -->
+  <rect x="358" y="64" width="252" height="252" rx="16" fill="url(#engineCard)" stroke="#1F6FEB" stroke-width="1.8"/>
+  <text x="484" y="88" text-anchor="middle" fill="#58A6FF" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.6">MOTOR ASSÍNCRONO</text>
+
+  <rect x="376" y="106" width="216" height="54" rx="10" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.55"/>
+  <text x="484" y="128" text-anchor="middle" fill="#F0F6FC" font-family="Consolas, monospace" font-size="11.5" font-weight="700">ScheduledExecutorService</text>
+  <text x="484" y="147" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10">Ciclo 3s em onResume() / pausa onPause()</text>
+
+  <rect x="376" y="172" width="216" height="58" rx="10" fill="#0D1117" stroke="#3FB950" stroke-opacity="0.55"/>
+  <text x="484" y="194" text-anchor="middle" fill="#3FB950" font-family="Consolas, monospace" font-size="11.5" font-weight="700">runDiagnostics()</text>
+  <text x="484" y="211" text-anchor="middle" fill="#C9D1D9" font-family="Consolas, monospace" font-size="9.8">portOpen = localOpen || vpnOpen</text>
+  <text x="484" y="224" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="9.6">hb.isFresh = (now - epoch) ≤ 15s</text>
+
+  <rect x="376" y="242" width="216" height="58" rx="10" fill="#0D1117" stroke="#A855F7" stroke-opacity="0.55"/>
+  <text x="484" y="264" text-anchor="middle" fill="#D2A8FF" font-family="Consolas, monospace" font-size="11.5" font-weight="700">Gatilho Manual Instantâneo</text>
+  <text x="484" y="283" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10">Botão "Verificar agora" → executor</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="610" y1="190" x2="654" y2="190" stroke="#3FB950" stroke-width="2.6" marker-end="url(#arrowGreen)"/>
+
+  <!-- Column 3: State Machine -->
+  <rect x="660" y="64" width="222" height="252" rx="16" fill="url(#stateCard)" stroke="#2EA043" stroke-width="1.8"/>
+  <text x="771" y="88" text-anchor="middle" fill="#3FB950" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.6">MÁQUINA DE ESTADOS</text>
+
+  <rect x="676" y="106" width="190" height="58" rx="10" fill="#0F2C1A" stroke="#2EA043" stroke-width="1.3"/>
+  <circle cx="693" cy="126" r="5" fill="#3FB950"/>
+  <text x="705" y="130" fill="#3FB950" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">ATIVA</text>
+  <text x="688" y="150" fill="#C9D1D9" font-family="Consolas, monospace" font-size="10">portOpen &amp;&amp; hb.isFresh</text>
+
+  <rect x="676" y="174" width="190" height="58" rx="10" fill="#2C210B" stroke="#D29922" stroke-width="1.3"/>
+  <circle cx="693" cy="194" r="5" fill="#F0B429"/>
+  <text x="705" y="198" fill="#F0B429" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">AGUARDANDO</text>
+  <text x="688" y="218" fill="#C9D1D9" font-family="Consolas, monospace" font-size="10">adbEnabled &amp;&amp; portOpen</text>
+
+  <rect x="676" y="242" width="190" height="58" rx="10" fill="#301215" stroke="#F85149" stroke-width="1.3"/>
+  <circle cx="693" cy="262" r="5" fill="#FF7B72"/>
+  <text x="705" y="266" fill="#FF7B72" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">INATIVA</text>
+  <text x="688" y="286" fill="#C9D1D9" font-family="Consolas, monospace" font-size="10">!adbEnabled || !portOpen</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="882" y1="190" x2="920" y2="190" stroke="#A855F7" stroke-width="2.6" marker-end="url(#arrowPurple)"/>
+
+  <!-- Column 4: Outputs -->
+  <rect x="926" y="64" width="166" height="252" rx="16" fill="#161B22" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="1009" y="88" text-anchor="middle" fill="#D2A8FF" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.6">SAÍDAS</text>
+
+  <rect x="942" y="108" width="134" height="86" rx="10" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.6"/>
+  <text x="1009" y="132" text-anchor="middle" fill="#58A6FF" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">Main UI Thread</text>
+  <text x="1009" y="152" text-anchor="middle" fill="#C9D1D9" font-family="Segoe UI, sans-serif" font-size="10.5">Handler(MainLooper)</text>
+  <text x="1009" y="170" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10">3 Cards + 8 Linhas</text>
+
+  <rect x="942" y="210" width="134" height="86" rx="10" fill="#0D1117" stroke="#3FB950" stroke-opacity="0.6"/>
+  <text x="1009" y="234" text-anchor="middle" fill="#3FB950" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">Logcat Stream</text>
+  <text x="1009" y="254" text-anchor="middle" fill="#C9D1D9" font-family="Consolas, monospace" font-size="10.2">TAG="AdbMonitor"</text>
+  <text x="1009" y="272" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="10">Auditoria &amp; Scripts</text>
+
+  <!-- Bottom Watchdog Integration Bar -->
+  <rect x="28" y="336" width="1064" height="60" rx="14" fill="#17140E" stroke="#D29922" stroke-width="1.4"/>
+  <circle cx="54" cy="366" r="7.5" fill="#D29922"/>
+  <text x="74" y="361" fill="#F0B429" font-family="Segoe UI, sans-serif" font-size="13" font-weight="800">Integração com Watchdog do Notebook via Túnel VPN</text>
+  <text x="74" y="381" fill="#C9D1D9" font-family="Consolas, monospace" font-size="11">PC / Watchdog  ──(adb connect &lt;VPN_IP&gt;:5555)──►  /sdcard/Android/data/com.mark.adbmonitor/files/adb_heartbeat.txt  ──►  Validação ≤ 15s</text>
+</svg>

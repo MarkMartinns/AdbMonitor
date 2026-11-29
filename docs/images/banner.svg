@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="ADB Monitor — Diagnóstico ADB TCP/IP, Porta 5555 e VPN Watchdog em Tempo Real">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080C12"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#101824"/>
+    </linearGradient>
+    <radialGradient id="emeraldAura" cx="16%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#2EA043" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#3FB950" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#2EA043" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueAura" cx="84%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleAura" cx="62%" cy="82%" r="34%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pulseStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2EA043"/>
+      <stop offset="28%" stop-color="#3FB950"/>
+      <stop offset="52%" stop-color="#06B6D4"/>
+      <stop offset="72%" stop-color="#58A6FF"/>
+      <stop offset="88%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#D29922"/>
+    </linearGradient>
+    <linearGradient id="pulseFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#58A6FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161B22" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0E141D" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="iconShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#2EA043" flood-opacity="0.42"/>
+    </filter>
+    <filter id="hudShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="376" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background Layers -->
+    <rect x="0" y="0" width="1200" height="380" fill="url(#heroBg)"/>
+    <rect x="0" y="0" width="1200" height="380" fill="url(#emeraldAura)"/>
+    <rect x="0" y="0" width="1200" height="380" fill="url(#blueAura)"/>
+    <rect x="0" y="0" width="1200" height="380" fill="url(#purpleAura)"/>
+
+    <!-- Subtle Tech Grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1">
+      <line x1="0" y1="95" x2="1200" y2="95"/>
+      <line x1="0" y1="190" x2="1200" y2="190"/>
+      <line x1="0" y1="285" x2="1200" y2="285"/>
+      <line x1="200" y1="0" x2="200" y2="380"/>
+      <line x1="400" y1="0" x2="400" y2="380"/>
+      <line x1="600" y1="0" x2="600" y2="380"/>
+      <line x1="800" y1="0" x2="800" y2="380"/>
+      <line x1="1000" y1="0" x2="1000" y2="380"/>
+    </g>
+
+    <!-- Luminous Bottom Telemetry Heartbeat Wave -->
+    <path d="M 0 326 L 190 326 L 216 326 L 234 294 L 254 348 L 274 304 L 292 326 L 540 326 L 566 326 L 584 282 L 606 352 L 626 298 L 644 326 L 910 326 L 936 326 L 954 290 L 974 344 L 994 302 L 1012 326 L 1200 326 L 1200 380 L 0 380 Z" fill="url(#pulseFill)"/>
+    <path d="M 0 326 L 190 326 L 216 326 L 234 294 L 254 348 L 274 304 L 292 326 L 540 326 L 566 326 L 584 282 L 606 352 L 626 298 L 644 326 L 910 326 L 936 326 L 954 290 L 974 344 L 994 302 L 1012 326 L 1200 326" fill="none" stroke="url(#pulseStroke)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonGlow)"/>
+
+    <!-- Pulse Peak Nodes -->
+    <circle cx="234" cy="294" r="5" fill="#3FB950"/><circle cx="234" cy="294" r="2.2" fill="#FFFFFF"/>
+    <circle cx="584" cy="282" r="5.5" fill="#58A6FF"/><circle cx="584" cy="282" r="2.2" fill="#FFFFFF"/>
+    <circle cx="954" cy="290" r="5" fill="#D2A8FF"/><circle cx="954" cy="290" r="2.2" fill="#FFFFFF"/>
+
+    <!-- Official ADB Monitor App Emblem (exact geometry from res/drawable/ic_launcher.xml) -->
+    <g transform="translate(52, 66)" filter="url(#iconShadow)">
+      <rect x="0" y="0" width="152" height="152" rx="34" fill="#0D1117" stroke="#30363D" stroke-width="2.2"/>
+      <g transform="translate(8, 8) scale(1.26)">
+        <!-- Inner Terminal Frame -->
+        <path d="M26,26 L82,26 A8,8 0 0,1 90,34 L90,74 A8,8 0 0,1 82,82 L26,82 A8,8 0 0,1 18,74 L18,34 A8,8 0 0,1 26,26 Z" fill="#161B22" stroke="#2EA043" stroke-width="3.2"/>
+        <!-- Glowing Prompt Chevron '>' -->
+        <path d="M34,44 L48,54 L34,64" fill="none" stroke="#3FB950" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonGlow)"/>
+        <!-- Glowing Cursor '_' (rect avoids 0-height filterUnits clipping) -->
+        <rect x="54" y="61.4" width="22" height="5.2" rx="2.6" fill="#58A6FF" filter="url(#neonGlow)"/>
+      </g>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="234" y="128" fill="#F0F6FC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1"><tspan fill="#3FB950" filter="url(#neonGlow)">ADB</tspan> Monitor</text>
+    <text x="236" y="164" fill="#B1BAC4" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="500">Diagnóstico ADB TCP/IP, Porta 5555 e VPN Watchdog em Tempo Real</text>
+
+    <!-- Colorful Feature Pill Strip -->
+    <g font-family="Segoe UI, sans-serif" font-size="11" font-weight="800">
+      <rect x="236" y="192" width="136" height="30" rx="15" fill="#0F2C1A" stroke="#2EA043" stroke-width="1.3"/>
+      <text x="304" y="211" text-anchor="middle" fill="#3FB950">PORTA 5555 TCP/IP</text>
+
+      <rect x="380" y="192" width="146" height="30" rx="15" fill="#0D223A" stroke="#58A6FF" stroke-width="1.3"/>
+      <text x="453" y="211" text-anchor="middle" fill="#79C0FF">VPN WG / TUN / IPSEC</text>
+
+      <rect x="534" y="192" width="120" height="30" rx="15" fill="#2C210B" stroke="#D29922" stroke-width="1.3"/>
+      <text x="594" y="211" text-anchor="middle" fill="#F0B429">HEARTBEAT 15s</text>
+
+      <rect x="662" y="192" width="134" height="30" rx="15" fill="#221134" stroke="#A855F7" stroke-width="1.3"/>
+      <text x="729" y="211" text-anchor="middle" fill="#D2A8FF">JAVA PURO • 21 KB</text>
+    </g>
+
+    <!-- Right-side Floating Live Telemetry HUD -->
+    <g transform="translate(824, 68)" filter="url(#hudShadow)">
+      <rect x="0" y="0" width="338" height="196" rx="18" fill="url(#hudBg)" stroke="#30363D" stroke-width="1.6"/>
+      <!-- HUD Header Bar -->
+      <circle cx="20" cy="20" r="4.5" fill="#F85149"/>
+      <circle cx="35" cy="20" r="4.5" fill="#D29922"/>
+      <circle cx="50" cy="20" r="4.5" fill="#3FB950"/>
+      <text x="320" y="24" text-anchor="end" fill="#8B949E" font-family="Consolas, monospace" font-size="10.5" font-weight="700">LIVE TELEMETRY • 3s</text>
+      <line x1="14" y1="34" x2="324" y2="34" stroke="#21262D" stroke-width="1.2"/>
+
+      <!-- Row 1: Conexão ADB -->
+      <rect x="14" y="44" width="310" height="30" rx="8" fill="#0D1117" stroke="#2EA043" stroke-opacity="0.45"/>
+      <circle cx="28" cy="59" r="4.5" fill="#3FB950"/>
+      <text x="42" y="63" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">CONEXÃO ADB</text>
+      <text x="312" y="63" text-anchor="end" fill="#3FB950" font-family="Consolas, monospace" font-size="11.5" font-weight="700">ATIVA (Notebook)</text>
+
+      <!-- Row 2: Porta 5555 -->
+      <rect x="14" y="81" width="310" height="30" rx="8" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.45"/>
+      <circle cx="28" cy="96" r="4.5" fill="#58A6FF"/>
+      <text x="42" y="100" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">PORTA 5555</text>
+      <text x="312" y="100" text-anchor="end" fill="#79C0FF" font-family="Consolas, monospace" font-size="11.5" font-weight="700">ABERTA • Local + VPN</text>
+
+      <!-- Row 3: VPN Ativa -->
+      <rect x="14" y="118" width="310" height="30" rx="8" fill="#0D1117" stroke="#A855F7" stroke-opacity="0.45"/>
+      <circle cx="28" cy="133" r="4.5" fill="#D2A8FF"/>
+      <text x="42" y="137" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">VPN / IP ATIVO</text>
+      <text x="312" y="137" text-anchor="end" fill="#D2A8FF" font-family="Consolas, monospace" font-size="11.5" font-weight="700">wg0 (10.10.10.10)</text>
+
+      <!-- Row 4: Heartbeat -->
+      <rect x="14" y="155" width="310" height="30" rx="8" fill="#0D1117" stroke="#D29922" stroke-opacity="0.45"/>
+      <circle cx="28" cy="170" r="4.5" fill="#F0B429"/>
+      <text x="42" y="174" fill="#8B949E" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">HEARTBEAT PC</text>
+      <text x="312" y="174" text-anchor="end" fill="#F0B429" font-family="Consolas, monospace" font-size="11.5" font-weight="700">há 2s  (fresh ≤ 15s)</text>
+    </g>
+
+    <!-- Version Tag Top-Right -->
+    <rect x="1002" y="22" width="166" height="30" rx="15" fill="#161B22" stroke="#30363D" stroke-width="1.3"/>
+    <circle cx="1020" cy="37" r="4.5" fill="#3FB950"/>
+    <text x="1093" y="41" text-anchor="middle" fill="#E6EDF3" font-family="Consolas, monospace" font-size="12.5" font-weight="700">v1.1 • API 26–34</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="2" y="2" width="1196" height="376" rx="26" fill="none" stroke="#30363D" stroke-width="2"/>
+</svg>
